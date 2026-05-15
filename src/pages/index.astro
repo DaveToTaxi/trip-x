@@ -1,0 +1,74 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout>
+  <main class="min-h-screen flex flex-col items-center justify-center px-6 text-center">
+    <!-- Logo -->
+    <div class="mb-10">
+      <h1 class="text-7xl md:text-9xl font-black tracking-[-0.08em] leading-none">
+        <span class="text-white">TRIP</span><span class="text-emerald-400">/</span><span class="text-white">X</span>
+      </h1>
+    </div>
+
+    <!-- Tagline -->
+    <p class="text-lg md:text-xl text-zinc-400 max-w-md mb-12 font-light">
+      Viaja a tu manera.
+    </p>
+
+    <!-- CTA -->
+    <div class="flex gap-4 flex-wrap justify-center">
+      <a
+        href="#"
+        class="inline-flex items-center gap-2 bg-emerald-400 text-black font-semibold px-8 py-3 rounded-full hover:bg-emerald-300 transition-colors text-lg"
+      >
+        Descargar app
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+      </a>
+      <a
+        href="#"
+        class="inline-flex items-center gap-2 border border-zinc-700 text-white font-semibold px-8 py-3 rounded-full hover:border-zinc-500 transition-colors text-lg"
+      >
+        Saber mas
+      </a>
+    </div>
+
+    <!-- Features -->
+    <div class="mt-24 grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl w-full text-left">
+      <div class="border border-zinc-800 rounded-2xl p-6 hover:border-zinc-600 transition-colors">
+        <div class="w-10 h-10 bg-emerald-400/10 rounded-xl flex items-center justify-center mb-4">
+          <svg class="text-emerald-400" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="10" r="3"/><path d="M12 2a8 8 0 0 0-8 8c0 6 8 12 8 12s8-6 8-12a8 8 0 0 0-8-8z"/></svg>
+        </div>
+        <h3 class="text-white font-semibold text-lg mb-2">Viaje a un toque</h3>
+        <p class="text-zinc-500 text-sm leading-relaxed">Pide tu taxi en segundos. Sin llamadas, sin esperas.</p>
+      </div>
+
+      <div class="border border-zinc-800 rounded-2xl p-6 hover:border-zinc-600 transition-colors">
+        <div class="w-10 h-10 bg-emerald-400/10 rounded-xl flex items-center justify-center mb-4">
+          <svg class="text-emerald-400" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+        </div>
+        <h3 class="text-white font-semibold text-lg mb-2">Seguimiento en vivo</h3>
+        <p class="text-zinc-500 text-sm leading-relaxed">Sabe donde esta tu taxi en todo momento. Llegada precisa.</p>
+      </div>
+
+      <div class="border border-zinc-800 rounded-2xl p-6 hover:border-zinc-600 transition-colors">
+        <div class="w-10 h-10 bg-emerald-400/10 rounded-xl flex items-center justify-center mb-4">
+          <svg class="text-emerald-400" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 1a3 3 0 0 0-3 3v8a3 3 0 0 0 6 0V4a3 3 0 0 0-3-3z"/><path d="M19 10v2a7 7 0 0 1-14 0v-2"/><line x1="12" y1="19" x2="12" y2="23"/><line x1="8" y1="23" x2="16" y2="23"/></svg>
+        </div>
+        <h3 class="text-white font-semibold text-lg mb-2">Precio justo</h3>
+        <p class="text-zinc-500 text-sm leading-relaxed">Tarifa cerrada antes de subir. Sin sorpresas al final del viaje.</p>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <p class="mt-24 text-zinc-700 text-sm">
+      &copy; {new Date().getFullYear()} TRIP/X. Todos los derechos reservados.
+    </p>
+  </main>
+</Layout>
+
+<style>
+  :root {
+    --font-mono: 'Courier New', monospace;
+  }
+</style>
