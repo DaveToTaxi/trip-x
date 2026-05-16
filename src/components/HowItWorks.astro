@@ -1,0 +1,71 @@
+---
+const steps = [
+  {
+    number: "01",
+    title: "Define tu ruta",
+    text: "Indica origen, destino, fecha y hora. El sistema prepara tu solicitud con todos los datos del trayecto.",
+    accent: "Ruta preparada",
+    icon: `<path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/>`,
+  },
+  {
+    number: "02",
+    title: "Revisa los detalles",
+    text: "Consulta el trayecto, precio estimado y punto de recogida antes de confirmar. Sin sorpresas.",
+    accent: "Sin sorpresas",
+    icon: `<path stroke-linecap="round" stroke-linejoin="round" d="M2.036 12.322a1.012 1.012 0 010-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>`,
+  },
+  {
+    number: "03",
+    title: "Confirma por WhatsApp",
+    text: "Hablas directamente con el servicio. Queda cerrado: conductor, hora y precio. Persona real, no un bot.",
+    accent: "Persona real",
+    icon: `<path stroke-linecap="round" stroke-linejoin="round" d="M7.5 8.25h9m-9 3H12m-9.75 1.51c0 1.6 1.123 2.994 2.707 3.227 1.129.166 2.27.293 3.423.379.35.026.67.21.865.501L12 21l2.755-4.133a1.14 1.14 0 01.865-.501 48.172 48.172 0 003.423-.379c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0012 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018z"/>`,
+  },
+];
+---
+
+<section id="how-it-works" class="relative py-28 lg:py-36">
+  <div class="sep absolute top-0 right-0 left-0"></div>
+
+  <div class="mx-auto max-w-7xl px-6">
+    <!-- Header -->
+    <div class="reveal mb-16 flex flex-col items-start gap-4 lg:flex-row lg:items-end lg:justify-between">
+      <div>
+        <p class="mb-3 text-xs font-semibold uppercase tracking-widest text-tx-red">Proceso</p>
+        <h2 class="max-w-lg text-3xl font-bold tracking-tight text-balance md:text-4xl">
+          Tres pasos. Cero incertidumbre.
+        </h2>
+      </div>
+      <a href="#booking" class="group flex items-center gap-1.5 text-sm font-medium text-tx-muted transition-colors hover:text-tx-text">
+        Empezar reserva
+        <svg class="h-3.5 w-3.5 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/>
+        </svg>
+      </a>
+    </div>
+
+    <!-- Steps grid -->
+    <div class="grid grid-cols-1 gap-px overflow-hidden rounded-2xl border border-white/6 bg-white/5 md:grid-cols-3">
+      {steps.map((step, i) => (
+        <div class={`reveal d${i + 1} group relative bg-tx-card/40 p-8 transition-colors hover:bg-tx-card/70 lg:p-10`}>
+          <!-- Number -->
+          <span class="text-5xl font-extrabold tracking-tighter" style="color:rgba(255,255,255,0.06)">{step.number}</span>
+
+          <!-- Icon -->
+          <div class="mt-6 flex h-11 w-11 items-center justify-center rounded-xl bg-tx-red/10 transition-colors group-hover:bg-tx-red/15">
+            <svg class="h-5 w-5 text-tx-red" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24" set:html={step.icon}></svg>
+          </div>
+
+          <!-- Copy -->
+          <h3 class="mt-5 text-lg font-bold">{step.title}</h3>
+          <p class="mt-2 text-sm leading-relaxed text-tx-muted">{step.text}</p>
+
+          <!-- Tag -->
+          <div class="mt-5 inline-flex rounded-full border border-tx-red/15 bg-tx-red/6 px-3 py-1 text-[10px] font-semibold text-tx-red uppercase tracking-wider">
+            {step.accent}
+          </div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

@@ -1,0 +1,250 @@
+---
+const WA = "https://wa.me/34919930212";
+---
+
+<section class="relative flex min-h-screen items-center justify-center overflow-hidden pt-20 pb-16">
+  <!-- Background layers -->
+  <div class="absolute inset-0 grid-bg opacity-60"></div>
+  <div class="absolute inset-0 vignette pointer-events-none"></div>
+
+  <!-- Red glow top-right -->
+  <div
+    class="absolute -top-40 right-[-8%] h-[600px] w-[600px] rounded-full glow-pulse pointer-events-none"
+    style="background:radial-gradient(circle, rgba(215,25,32,0.15) 0%, transparent 70%)"
+  ></div>
+  <!-- Faint bottom-left -->
+  <div
+    class="absolute -bottom-60 -left-40 h-[500px] w-[500px] rounded-full pointer-events-none"
+    style="background:radial-gradient(circle, rgba(215,25,32,0.05) 0%, transparent 70%)"
+  ></div>
+
+  <div class="relative z-10 mx-auto w-full max-w-7xl px-6">
+    <div class="flex flex-col gap-12 lg:flex-row lg:items-center lg:gap-16">
+
+      <!-- LEFT: Copy -->
+      <div class="flex-1 space-y-8">
+        <!-- Badge -->
+        <div class="anim-up inline-flex items-center gap-2.5 rounded-full border border-white/10 bg-white/5 px-5 py-2 backdrop-blur-sm">
+          <span class="relative flex h-2 w-2">
+            <span class="ping absolute inline-flex h-full w-full rounded-full opacity-60" style="background:#D71920"></span>
+            <span class="relative inline-flex h-2 w-2 rounded-full" style="background:#D71920"></span>
+          </span>
+          <span class="text-[11px] font-semibold tracking-widest text-tx-muted uppercase">
+            Taxi oficial Madrid · Reserva inteligente
+          </span>
+        </div>
+
+        <!-- H1 -->
+        <h1 class="anim-up-d1 max-w-2xl text-[clamp(2.4rem,5.5vw,4.5rem)] leading-[1.05] font-extrabold tracking-tight text-balance">
+          Taxi oficial Madrid,<br class="hidden sm:block" />
+          <span class="text-tx-red glow-text">pero con cerebro digital.</span>
+        </h1>
+
+        <!-- Subtitle -->
+        <p class="anim-up-d2 max-w-lg text-lg leading-relaxed text-tx-muted text-pretty">
+          Reserva tu traslado al aeropuerto, estación o ciudad.
+          Ruta clara, precio estimado y confirmación directa por WhatsApp.
+        </p>
+
+        <!-- CTAs -->
+        <div class="anim-up-d3 flex flex-col gap-3 sm:flex-row sm:items-center">
+          <a
+            href="#booking"
+            class="group inline-flex items-center justify-center gap-2.5 rounded-xl bg-tx-red px-7 py-4 text-sm font-semibold text-white shadow-lg shadow-tx-red/20 transition-all hover:shadow-tx-red/40 hover:brightness-110"
+          >
+            <svg class="h-4 w-4" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15.59 14.37a6 6 0 01-5.84 7.38v-4.8m5.84-2.58a14.98 14.98 0 006.16-12.12A14.98 14.98 0 009.631 8.41m5.96 5.96a14.926 14.926 0 01-5.841 2.58m-.119-8.54a6 6 0 00-7.381 5.84h4.8m2.581-5.84a14.927 14.927 0 00-2.58 5.84m2.699 2.7c-.103.021-.207.041-.311.06a15.09 15.09 0 01-2.448-2.448 14.9 14.9 0 01.06-.312m-2.24 2.39a4.493 4.493 0 00-1.757 4.306 4.493 4.493 0 004.306-1.758M16.5 9a1.5 1.5 0 11-3 0 1.5 1.5 0 013 0z"/>
+            </svg>
+            Calcular viaje
+            <svg class="h-4 w-4 transition-transform group-hover:translate-x-0.5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3"/>
+            </svg>
+          </a>
+          <a
+            href={WA}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="group inline-flex items-center justify-center gap-2.5 rounded-xl border border-white/10 bg-white/5 px-7 py-4 text-sm font-medium text-tx-muted backdrop-blur-sm transition-all hover:border-tx-red/30 hover:bg-white/8 hover:text-tx-text"
+          >
+            <svg class="h-4 w-4 text-tx-red" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
+            </svg>
+            WhatsApp directo
+          </a>
+        </div>
+
+        <!-- Microcopy -->
+        <p class="anim-up-d4 text-[11px] text-tx-muted/40 tracking-wide">
+          Sin apps raras · Sin cancelaciones fantasma · Conductor real
+        </p>
+
+        <!-- Stats -->
+        <div class="anim-up-d4 flex items-center gap-8 pt-1">
+          <div>
+            <p class="text-xl font-bold tracking-tight">24h</p>
+            <p class="text-xs text-tx-muted">Disponibilidad</p>
+          </div>
+          <div class="h-8 w-px bg-white/8"></div>
+          <div>
+            <p class="text-xl font-bold tracking-tight">4.9</p>
+            <p class="text-xs text-tx-muted">Valoración</p>
+          </div>
+          <div class="h-8 w-px bg-white/8"></div>
+          <div>
+            <p class="text-xl font-bold tracking-tight">+2k</p>
+            <p class="text-xs text-tx-muted">Trayectos</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- RIGHT: Route panel -->
+      <div class="w-full flex-shrink-0 lg:w-[420px] anim-up-d2">
+        <div class="relative overflow-hidden rounded-2xl border border-white/8 bg-tx-card/60 shadow-2xl shadow-black/50 backdrop-blur-xl">
+          <!-- Top accent -->
+          <div class="h-px" style="background:linear-gradient(90deg,transparent,rgba(215,25,32,0.5),transparent)"></div>
+
+          <div class="p-6">
+            <!-- Panel header -->
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-3">
+                <div class="flex h-9 w-9 items-center justify-center rounded-lg bg-tx-red/10">
+                  <svg class="h-4 w-4 text-tx-red" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/>
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/>
+                  </svg>
+                </div>
+                <div>
+                  <p class="text-sm font-semibold">TRIP<span class="text-tx-red">/X</span></p>
+                  <p class="text-[10px] text-tx-muted">Sistema de reservas</p>
+                </div>
+              </div>
+              <div class="flex items-center gap-1.5">
+                <span class="relative flex h-2 w-2">
+                  <span class="ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+                  <span class="relative inline-flex h-2 w-2 rounded-full bg-emerald-500"></span>
+                </span>
+                <span class="text-[10px] font-medium text-emerald-400">Activo</span>
+              </div>
+            </div>
+
+            <!-- Separator -->
+            <div class="my-5 sep"></div>
+
+            <!-- Route (animated via JS) -->
+            <div id="route-display" class="space-y-4">
+              <!-- Injected by script -->
+            </div>
+
+            <!-- Dots -->
+            <div class="mt-4 flex items-center justify-center gap-1.5" id="route-dots"></div>
+
+            <!-- Separator -->
+            <div class="my-5 sep"></div>
+
+            <!-- Panel footer -->
+            <div class="flex items-center justify-between">
+              <div class="flex items-center gap-2">
+                <svg class="h-3.5 w-3.5 text-tx-red/70" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/>
+                </svg>
+                <span class="text-[11px] font-medium text-tx-muted">Taxi oficial Madrid</span>
+              </div>
+              <a href="#booking" class="flex items-center gap-1 text-xs font-semibold text-tx-red hover:text-tx-red-b transition-colors">
+                Reservar
+                <svg class="h-3 w-3" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Route SVG decoration -->
+        <div class="mt-6 flex justify-center">
+          <svg width="400" height="40" viewBox="0 0 400 40" fill="none" class="w-full max-w-xs opacity-20" aria-hidden="true">
+            <path d="M0 20 Q100 4 200 20 Q300 36 400 20" stroke="#D71920" stroke-width="1.5" stroke-dasharray="8 4" class="dash"/>
+            <circle cx="0" cy="20" r="4" fill="#D71920" opacity="0.5"/>
+            <circle cx="0" cy="20" r="2" fill="#D71920"/>
+            <circle cx="200" cy="20" r="2.5" fill="#D71920" opacity="0.3"/>
+            <circle cx="400" cy="20" r="4" fill="#D71920" opacity="0.5"/>
+            <circle cx="400" cy="20" r="2" fill="#D71920"/>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Bottom fade -->
+  <div class="absolute right-0 bottom-0 left-0 h-24 pointer-events-none" style="background:linear-gradient(to top, #050607, transparent)"></div>
+</section>
+
+<script>
+  const routes = [
+    { from: "Las Rozas de Madrid", to: "Aeropuerto T4 Barajas", eta: "38 min", km: "32 km", price: "~42 €" },
+    { from: "Chamartín Estación", to: "Aeropuerto T1 Barajas", eta: "22 min", km: "14 km", price: "~22 €" },
+    { from: "Atocha Renfe", to: "IFEMA Feria de Madrid", eta: "18 min", km: "11 km", price: "~18 €" },
+    { from: "Majadahonda", to: "Aeropuerto T4 Barajas", eta: "32 min", km: "28 km", price: "~38 €" },
+  ];
+
+  let current = 0;
+  const display = document.getElementById("route-display")!;
+  const dotsEl = document.getElementById("route-dots")!;
+
+  function renderDots() {
+    dotsEl.innerHTML = routes.map((_, i) =>
+      `<div class="h-1 rounded-full transition-all duration-300 ${i === current ? "w-5 bg-tx-red" : "w-1.5 bg-white/20"}"></div>`
+    ).join("");
+  }
+
+  function renderRoute() {
+    const r = routes[current];
+    display.innerHTML = `
+      <div class="route-in space-y-0">
+        <div class="flex items-start gap-3">
+          <div class="flex flex-col items-center pt-1">
+            <div class="h-2.5 w-2.5 rounded-full border-2 flex-shrink-0" style="border-color:#D71920"></div>
+            <div class="my-1 h-8 w-px" style="background:linear-gradient(to bottom, rgba(215,25,32,0.5), rgba(215,25,32,0.1))"></div>
+          </div>
+          <div>
+            <p class="text-[10px] font-medium uppercase tracking-widest text-tx-muted/60 mb-0.5">Recogida</p>
+            <p class="text-sm font-semibold">${r.from}</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-3">
+          <div class="flex flex-col items-center pt-1">
+            <div class="h-2.5 w-2.5 rounded-full flex-shrink-0" style="background:#D71920"></div>
+          </div>
+          <div>
+            <p class="text-[10px] font-medium uppercase tracking-widest text-tx-muted/60 mb-0.5">Destino</p>
+            <p class="text-sm font-semibold">${r.to}</p>
+          </div>
+        </div>
+      </div>
+      <div class="grid grid-cols-3 gap-2">
+        <div class="rounded-lg bg-white/5 px-3 py-2.5 text-center">
+          <svg class="mx-auto mb-1 h-3 w-3 text-tx-muted/50" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6v6h4.5m4.5 0a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+          <p class="text-xs font-bold">${r.eta}</p>
+          <p class="text-[9px] text-tx-muted">Tiempo</p>
+        </div>
+        <div class="rounded-lg bg-white/5 px-3 py-2.5 text-center">
+          <svg class="mx-auto mb-1 h-3 w-3 text-tx-muted/50" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/></svg>
+          <p class="text-xs font-bold">${r.km}</p>
+          <p class="text-[9px] text-tx-muted">Distancia</p>
+        </div>
+        <div class="rounded-lg bg-white/5 px-3 py-2.5 text-center">
+          <svg class="mx-auto mb-1 h-3 w-3 text-tx-muted/50" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75m-3-7.036A11.959 11.959 0 013.598 6 11.99 11.99 0 003 9.749c0 5.592 3.824 10.29 9 11.623 5.176-1.332 9-6.03 9-11.622 0-1.31-.21-2.571-.598-3.751h-.152c-3.196 0-6.1-1.248-8.25-3.285z"/></svg>
+          <p class="text-xs font-bold">${r.price}</p>
+          <p class="text-[9px] text-tx-muted">Estimado</p>
+        </div>
+      </div>
+    `;
+    renderDots();
+  }
+
+  renderRoute();
+
+  setInterval(() => {
+    current = (current + 1) % routes.length;
+    renderRoute();
+  }, 4000);
+</script>
