@@ -41,6 +41,54 @@ body {
   height: 1px;
 }
 
+/* Banda diagonal TaxiMadrid — el elemento de identidad */
+.diagonal-band {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+.diagonal-band::before {
+  content: "";
+  position: absolute;
+  top: -20%;
+  left: -10%;
+  width: 140%;
+  height: 3px;
+  background: linear-gradient(90deg, transparent 0%, #D71920 20%, #D71920 80%, transparent 100%);
+  transform: rotate(-8deg);
+  transform-origin: left center;
+  opacity: 0.12;
+}
+.diagonal-band::after {
+  content: "";
+  position: absolute;
+  bottom: -20%;
+  right: -10%;
+  width: 140%;
+  height: 1.5px;
+  background: linear-gradient(90deg, transparent 0%, #D71920 30%, #D71920 70%, transparent 100%);
+  transform: rotate(-8deg);
+  transform-origin: right center;
+  opacity: 0.05;
+}
+
+/* Diagonal sep — línea roja diagonal entre secciones */
+.diagonal-sep {
+  position: relative;
+  height: 2px;
+  overflow: hidden;
+}
+.diagonal-sep::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(90deg, transparent, #D71920 30%, #D71920 70%, transparent);
+  opacity: 0.35;
+  transform: skewX(-45deg) scaleX(0.6);
+  transform-origin: left;
+}
+
 /* Animations */
 @keyframes ping {
   75%,

@@ -4,8 +4,10 @@ const year = new Date().getFullYear();
 ---
 
 <footer class="relative border-t border-white/6 bg-tx-surface">
-  <!-- Diagonal brand band (TaxiMadrid brand DNA - la banda roja diagonal) -->
-  <div class="absolute top-0 right-0 left-0 h-px" style="background:linear-gradient(90deg,transparent 0%,#D71920 30%,#D71920 70%,transparent 100%);opacity:0.5"></div>
+  <!-- Banda diagonal TaxiMadrid — más prominente -->
+  <div class="absolute top-0 right-0 left-0 overflow-hidden" style="height:4px">
+    <div style="position:absolute;inset:0;background:linear-gradient(90deg,transparent 0%,#D71920 20%,#FF3B30 50%,#D71920 80%,transparent 100%);transform:skewX(-15deg);opacity:0.7"></div>
+  </div>
 
   <div class="mx-auto max-w-7xl px-6 py-16 lg:py-20">
     <div class="flex flex-col gap-12 lg:flex-row lg:gap-20">

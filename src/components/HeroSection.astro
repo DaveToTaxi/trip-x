@@ -7,6 +7,9 @@ const WA = "https://wa.me/34919930212";
   <div class="absolute inset-0 grid-bg opacity-60"></div>
   <div class="absolute inset-0 vignette pointer-events-none"></div>
 
+  <!-- Banda diagonal TaxiMadrid — la seña de identidad -->
+  <div class="diagonal-band"></div>
+
   <!-- Red glow top-right -->
   <div
     class="absolute -top-40 right-[-8%] h-[600px] w-[600px] rounded-full glow-pulse pointer-events-none"
@@ -37,8 +40,15 @@ const WA = "https://wa.me/34919930212";
         <!-- H1 -->
         <h1 class="anim-up-d1 max-w-2xl text-[clamp(2.4rem,5.5vw,4.5rem)] leading-[1.05] font-extrabold tracking-tight text-balance">
           Taxi oficial Madrid,<br class="hidden sm:block" />
-          <span class="text-tx-red glow-text">pero con cerebro digital.</span>
+          pero con cerebro digital.
         </h1>
+
+        <!-- Banda diagonal visible — DNA visual TaxiMadrid -->
+        <div class="anim-up-d1 flex items-center gap-3 mt-1">
+          <div class="h-px flex-1 max-w-[60px]" style="background:rgba(255,255,255,0.08)"></div>
+          <div class="h-[3px] w-20 rounded-full" style="background:linear-gradient(90deg,#D71920,#FF3B30);transform:skewX(-12deg);box-shadow:0 0 12px rgba(215,25,32,0.5)"></div>
+          <div class="h-px flex-1" style="background:rgba(255,255,255,0.04)"></div>
+        </div>
 
         <!-- Subtitle -->
         <p class="anim-up-d2 max-w-lg text-lg leading-relaxed text-tx-muted text-pretty">
