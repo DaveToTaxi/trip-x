@@ -37,8 +37,27 @@ const features = [
   <div class="mx-auto max-w-7xl px-6">
     <div class="flex flex-col gap-16 lg:flex-row lg:gap-20">
 
-      <!-- Left: Copy -->
+      <!-- Left: Foto taxi + Copy -->
       <div class="reveal flex-1 space-y-6">
+        <!-- Foto taxi de noche -->
+        <div class="relative overflow-hidden rounded-2xl border border-white/6" style="height:220px">
+          <img
+            src="https://images.unsplash.com/photo-1617886322168-72b886573c35?auto=format&fit=crop&w=800&q=70"
+            alt="Taxi oficial Madrid"
+            class="h-full w-full object-cover object-center"
+            loading="lazy"
+          />
+          <div class="absolute inset-0" style="background:linear-gradient(to top, rgba(5,6,7,0.7) 0%, transparent 60%)"></div>
+          <!-- Badge sobre la foto -->
+          <div class="absolute bottom-4 left-4 flex items-center gap-2 rounded-full border border-white/10 bg-tx-base/80 px-3 py-1.5 backdrop-blur-sm">
+            <span class="relative flex h-2 w-2">
+              <span class="ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
+              <span class="relative inline-flex h-2 w-2 rounded-full bg-emerald-500"></span>
+            </span>
+            <span class="text-[11px] font-semibold text-tx-text">Taxi oficial · En servicio</span>
+          </div>
+        </div>
+
         <p class="text-xs font-semibold uppercase tracking-widest text-tx-red">Por qué TRIP/X</p>
         <h2 class="max-w-lg text-3xl font-bold tracking-tight text-balance md:text-4xl">
           No es otra app.{" "}

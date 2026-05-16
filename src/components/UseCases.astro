@@ -55,7 +55,22 @@ const cases = [
         <a
           href="#booking"
           class={`reveal d${Math.min(i + 1, 5)} group relative flex flex-col justify-between overflow-hidden rounded-xl border border-white/6 bg-tx-card/30 p-6 transition-all hover:border-tx-red/25 hover:bg-tx-card/60`}
+          style={i === 0 ? "padding-top:0" : ""}
         >
+          {i === 0 && (
+            <div class="relative -mx-6 mb-5 h-36 overflow-hidden" style="margin-top:0">
+              <img
+                src="https://images.unsplash.com/photo-1436491865332-7a61a109cc05?auto=format&fit=crop&w=600&q=60"
+                alt="Aeropuerto Madrid Barajas"
+                class="h-full w-full object-cover object-center transition-transform duration-500 group-hover:scale-105"
+                loading="lazy"
+              />
+              <div class="absolute inset-0" style="background:linear-gradient(to bottom, transparent 40%, rgba(23,27,34,0.9) 100%)"></div>
+              <div class="absolute top-3 right-3">
+                <span class="rounded-full bg-tx-red px-2.5 py-1 text-[10px] font-bold text-white uppercase tracking-wider">Popular</span>
+              </div>
+            </div>
+          )}
           <div>
             <div class="flex items-start justify-between">
               <div class="flex h-11 w-11 items-center justify-center rounded-xl bg-tx-red/8 transition-colors group-hover:bg-tx-red/14">
@@ -68,9 +83,11 @@ const cases = [
             <h3 class="mt-5 text-base font-bold">{uc.title}</h3>
             <p class="mt-2 text-sm leading-relaxed text-tx-muted">{uc.description}</p>
           </div>
-          <div class="mt-5">
-            <span class="rounded-full bg-white/5 px-2.5 py-1 text-[10px] font-medium text-tx-muted">{uc.tag}</span>
-          </div>
+          {i !== 0 && (
+            <div class="mt-5">
+              <span class="rounded-full bg-white/5 px-2.5 py-1 text-[10px] font-medium text-tx-muted">{uc.tag}</span>
+            </div>
+          )}
         </a>
       ))}
     </div>
