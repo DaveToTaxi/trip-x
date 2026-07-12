@@ -4,7 +4,7 @@ const year = new Date().getFullYear();
 ---
 
 <footer class="relative border-t border-white/6 bg-tx-surface">
-  <!-- Banda diagonal TaxiMadrid — más prominente -->
+  <!-- Banda diagonal -->
   <div class="absolute top-0 right-0 left-0 overflow-hidden" style="height:4px">
     <div style="position:absolute;inset:0;background:linear-gradient(90deg,transparent 0%,#D71920 20%,#FF3B30 50%,#D71920 80%,transparent 100%);transform:skewX(-15deg);opacity:0.7"></div>
   </div>
@@ -14,20 +14,18 @@ const year = new Date().getFullYear();
 
       <!-- Brand block -->
       <div class="flex-1 space-y-5">
-        <!-- Logo with diagonal -->
         <div>
           <p class="text-2xl font-extrabold tracking-tighter">
             TRIP<span class="text-tx-red">/</span>X
           </p>
-          <!-- The slash IS the diagonal band — Madrid taxi DNA -->
           <p class="mt-1 text-[10px] font-mono text-tx-muted/40 tracking-widest uppercase">
-            La banda diagonal · Madrid taxi DNA
+            Tecnología del grupo TroncoCorp
           </p>
         </div>
 
         <p class="max-w-xs text-sm leading-relaxed text-tx-muted">
-          Tecnología de reserva para taxi oficial Madrid.
-          Calcula, reserva y confirma tu traslado en segundos.
+          Sistema operativo de taxi. Calcula, reserva, despacha y confirma.
+          Tecnología real, 0% humo. Construido por TripX, operado por MadridTaxis.
         </p>
 
         <!-- WA CTA -->
@@ -47,12 +45,11 @@ const year = new Date().getFullYear();
       <!-- Nav columns -->
       <div class="flex flex-col gap-8 sm:flex-row sm:gap-16">
         <div>
-          <p class="mb-4 text-[11px] font-semibold uppercase tracking-widest text-tx-muted/50">Reservas</p>
+          <p class="mb-4 text-[11px] font-semibold uppercase tracking-widest text-tx-muted/50">TripX</p>
           <nav class="flex flex-col gap-2.5">
-            <a href="#booking" class="text-sm text-tx-muted hover:text-tx-text transition-colors">Calcular viaje</a>
+            <a href="#tecnologia" class="text-sm text-tx-muted hover:text-tx-text transition-colors">Tecnología</a>
             <a href="#how-it-works" class="text-sm text-tx-muted hover:text-tx-text transition-colors">Cómo funciona</a>
-            <a href="#use-cases" class="text-sm text-tx-muted hover:text-tx-text transition-colors">Trayectos</a>
-            <a href={WA} target="_blank" rel="noopener noreferrer" class="text-sm text-tx-muted hover:text-tx-text transition-colors">WhatsApp directo</a>
+            <a href="#booking" class="text-sm text-tx-muted hover:text-tx-text transition-colors">Reservar</a>
           </nav>
         </div>
 
@@ -66,11 +63,23 @@ const year = new Date().getFullYear();
               class="text-sm text-tx-muted hover:text-tx-text transition-colors flex items-center gap-1.5"
             >
               MadridTaxis.es
+              <span class="text-[10px] text-tx-muted/30">· operadora</span>
               <svg class="h-3 w-3 opacity-40" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/>
               </svg>
             </a>
-            <span class="text-sm text-tx-muted/30">TroncoCorp</span>
+            <a
+              href="https://troncocorp.com"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-sm text-tx-muted hover:text-tx-text transition-colors flex items-center gap-1.5"
+            >
+              TroncoCorp
+              <span class="text-[10px] text-tx-muted/30">· holding</span>
+              <svg class="h-3 w-3 opacity-40" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M4.5 19.5l15-15m0 0H8.25m11.25 0v11.25"/>
+              </svg>
+            </a>
           </nav>
         </div>
       </div>
@@ -79,17 +88,16 @@ const year = new Date().getFullYear();
     <!-- Bottom bar -->
     <div class="mt-14 flex flex-col gap-4 border-t border-white/5 pt-8 sm:flex-row sm:items-center sm:justify-between">
       <div class="space-y-1">
-        <!-- Powered by relationship: MadridTaxis.es IS powered by TRIP/X -->
         <p class="text-[11px] text-tx-muted/40">
           <a href="https://madridtaxis.es" target="_blank" rel="noopener noreferrer" class="hover:text-tx-muted transition-colors">MadridTaxis.es</a>
-          {" "}impulsado por TRIP<span class="text-tx-red">/</span>X
+          {" "}opera con TRIP<span class="text-tx-red">/</span>X
         </p>
         <p class="text-[10px] text-tx-muted/25">
-          Una iniciativa de TroncoCorp · Tecnología de movilidad Madrid
+          TRIP/X es un producto de TripX — TroncoCorp Mobility · Madrid
         </p>
       </div>
       <p class="text-[11px] text-tx-muted/30">
-        &copy; {year} TRIP/X · Taxi oficial Madrid
+        &copy; {year} TripX · TroncoCorp
       </p>
     </div>
   </div>

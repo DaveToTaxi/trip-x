@@ -2,51 +2,75 @@
 const modules = [
   {
     num: "01",
-    title: "Calculadora",
-    description: "Tarifas oficiales Madrid 2026 en tiempo real. Precio estimado antes de confirmar. Transparencia total.",
+    title: "Calculadora oficial",
+    description: "Tarifas oficiales Madrid 2026. Google Maps Routing + OSRM + Haversine fallback. Precio estimado antes de confirmar.",
     tag: "Tarifa oficial",
-    photo: "https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=600&q=50",
+    photo: "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=600&h=400&fit=crop&auto=format",
     icon: `<path stroke-linecap="round" stroke-linejoin="round" d="M9 7.5l3 4.5m0 0l3-4.5M12 12v5.25M15 12H9m6 3H9m12-3a9 9 0 11-18 0 9 9 0 0118 0z"/>`,
   },
   {
     num: "02",
-    title: "Asistente de voz",
-    description: "Reserva tu taxi hablando. IA activa 24h que entiende origen, destino y hora sin tocar la pantalla.",
+    title: "Voz IA 24/7",
+    description: "Vapi.ai + Claude Haiku + Web Speech API. Reserva hablando. Entiende origen, destino y hora sin tocar pantalla. Multi-turno.",
     tag: "IA activa",
-    photo: "https://images.unsplash.com/photo-1620712943543-bcc4688e7485?auto=format&fit=crop&w=600&q=50",
+    photo: "https://images.unsplash.com/photo-1589254065878-42c9da997008?w=600&h=400&fit=crop&auto=format",
     icon: `<path stroke-linecap="round" stroke-linejoin="round" d="M12 18.75a6 6 0 006-6v-1.5m-6 7.5a6 6 0 01-6-6v-1.5m6 7.5v3.75m-3.75 0h7.5M12 15.75a3 3 0 01-3-3V4.5a3 3 0 116 0v8.25a3 3 0 01-3 3z"/>`,
   },
   {
     num: "03",
-    title: "Pin GPS",
-    description: "Marca un punto exacto en el mapa y el taxi va ahí. Sin errores de dirección, sin malentendidos.",
-    tag: "Precisión",
-    photo: "https://images.unsplash.com/photo-1535378917042-10a22c95931a?auto=format&fit=crop&w=600&q=50",
-    icon: `<path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/>`,
+    title: "KernelTron Dispatch",
+    description: "State machine atómica con FOR UPDATE. Zonas PostGIS, auto-despacho, timeout 60s con pg_cron. Mensajería Realtime.",
+    tag: "Dispatch",
+    photo: "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=600&h=400&fit=crop&auto=format",
+    icon: `<path stroke-linecap="round" stroke-linejoin="round" d="M3.75 13.5l10.5-11.25L12 10.5h8.25L9.75 21.75 12 13.5H3.75z"/>`,
   },
   {
     num: "04",
-    title: "Accesibilidad",
-    description: "Interfaz adaptada WCAG 2.1. Alto contraste, navegación por voz y texto grande para todos.",
-    tag: "WCAG 2.1",
-    photo: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=600&q=50",
-    icon: `<path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z"/>`,
+    title: "Centralita en vivo",
+    description: "Dashboard operador con mapa de flota, panel de reservas entrantes, estado de conductores. Todo en tiempo real vía Supabase Realtime.",
+    tag: "Realtime",
+    photo: "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=600&h=400&fit=crop&auto=format",
+    icon: `<path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/>`,
   },
   {
     num: "05",
-    title: "Tracking",
-    description: "Sigue el taxi en tiempo real. ETA, estado del viaje y notificaciones automáticas al pasajero.",
-    tag: "Tiempo real",
-    photo: "https://images.unsplash.com/photo-1551650975-87deedd944c3?auto=format&fit=crop&w=600&q=50",
-    icon: `<path stroke-linecap="round" stroke-linejoin="round" d="M3 13.125C3 12.504 3.504 12 4.125 12h2.25c.621 0 1.125.504 1.125 1.125v6.75C7.5 20.496 6.996 21 6.375 21h-2.25A1.125 1.125 0 013 19.875v-6.75zM9.75 8.625c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125v11.25c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V8.625zM16.5 4.125c0-.621.504-1.125 1.125-1.125h2.25C20.496 3 21 3.504 21 4.125v15.75c0 .621-.504 1.125-1.125 1.125h-2.25a1.125 1.125 0 01-1.125-1.125V4.125z"/>`,
+    title: "Tracking GPS",
+    description: "Posiciones GPS con PostGIS. TTL automático vía pg_cron. Precisión ±3 metros, latencia <1 segundo. Histórico completo.",
+    tag: "GPS",
+    photo: "https://images.unsplash.com/photo-1611974789855-9c2a0a7236a3?w=600&h=400&fit=crop&auto=format",
+    icon: `<path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z"/>`,
   },
   {
     num: "06",
-    title: "Centralita",
-    description: "Gestión de llamadas integrada. Despacho inteligente, registro de reservas y automatización.",
-    tag: "Integrada",
-    photo: "https://images.unsplash.com/photo-1527430253228-e93688616381?auto=format&fit=crop&w=600&q=50",
-    icon: `<path stroke-linecap="round" stroke-linejoin="round" d="M2.25 6.75c0 8.284 6.716 15 15 15h2.25a2.25 2.25 0 002.25-2.25v-1.372c0-.516-.351-.966-.852-1.091l-4.423-1.106c-.44-.11-.902.055-1.173.417l-.97 1.293c-.282.376-.769.542-1.21.38a12.035 12.035 0 01-7.143-7.143c-.162-.441.004-.928.38-1.21l1.293-.97c.363-.271.527-.734.417-1.173L6.963 3.102a1.125 1.125 0 00-1.091-.852H4.5A2.25 2.25 0 002.25 4.5v2.25z"/>`,
+    title: "Multi-canal",
+    description: "WhatsApp, Telegram, SMS (Twilio), Email, Push Web, Voz (Zadarma). El cliente elige cómo comunicarse. Todos integrados.",
+    tag: "6 canales",
+    photo: "https://images.unsplash.com/photo-1577563908411-5077b6dc7624?w=600&h=400&fit=crop&auto=format",
+    icon: `<path stroke-linecap="round" stroke-linejoin="round" d="M7.5 8.25h9m-9 3H12m-9.75 1.51c0 1.6 1.123 2.994 2.707 3.227 1.129.166 2.27.293 3.423.379.35.026.67.21.865.501L12 21l2.755-4.133a1.14 1.14 0 01.865-.501 48.172 48.172 0 003.423-.379c1.584-.233 2.707-1.626 2.707-3.228V6.741c0-1.602-1.123-2.995-2.707-3.228A48.394 48.394 0 0012 3c-2.392 0-4.744.175-7.043.513C3.373 3.746 2.25 5.14 2.25 6.741v6.018z"/>`,
+  },
+  {
+    num: "07",
+    title: "Pagos flexibles",
+    description: "Stripe integrado. Precio fijo cerrado o taxímetro. Pago online o en persona. Sin surge pricing, sin sorpresas.",
+    tag: "Stripe",
+    photo: "https://images.unsplash.com/photo-1563013544-824ae1b704d3?w=600&h=400&fit=crop&auto=format",
+    icon: `<path stroke-linecap="round" stroke-linejoin="round" d="M2.25 8.25h19.5M2.25 9h19.5m-16.5 5.25h6m-6 2.25h3m-3.75 3h15a2.25 2.25 0 002.25-2.25V6.75A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25v10.5A2.25 2.25 0 004.5 19.5z"/>`,
+  },
+  {
+    num: "08",
+    title: "App Conductor",
+    description: "DriverApp con countdown 60s + beep sonoro. Aceptar/rechazar con un tap. Login PIN con bcrypt. Sesión persistente.",
+    tag: "Driver App",
+    photo: "https://images.unsplash.com/photo-1551650975-87deedd944c3?w=600&h=400&fit=crop&auto=format",
+    icon: `<path stroke-linecap="round" stroke-linejoin="round" d="M10.5 1.5H8.25A2.25 2.25 0 006 3.75v16.5a2.25 2.25 0 002.25 2.25h7.5A2.25 2.25 0 0018 20.25V3.75a2.25 2.25 0 00-2.25-2.25H13.5m-3 0V3h3V1.5m-3 0h3m-3 18.75h3"/>`,
+  },
+  {
+    num: "09",
+    title: "PWA Pro",
+    description: "Service worker, offline-ready, instalable en homescreen. WCAG 2.1 accesible. Schema.org SEO. Multi-idioma (ES/EN).",
+    tag: "PWA",
+    photo: "https://images.unsplash.com/photo-1570129477492-45c003edd2be?w=600&h=400&fit=crop&auto=format",
+    icon: `<path stroke-linecap="round" stroke-linejoin="round" d="M9 17.25v1.007a3 3 0 01-.879 2.122L7.5 21h9l-.621-.621A3 3 0 0115 18.257V17.25m6-12V15a2.25 2.25 0 01-2.25 2.25H5.25A2.25 2.25 0 013 15V5.25A2.25 2.25 0 015.25 3h13.5A2.25 2.25 0 0121 5.25z"/>`,
   },
 ];
 ---
@@ -68,20 +92,20 @@ const modules = [
     <div class="reveal mb-20 flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
       <div>
         <p class="mb-4 text-[11px] font-semibold uppercase tracking-[0.2em] text-tx-red">
-          TRIP<span class="text-tx-text">/</span>X · Módulos
+          TRIP<span class="text-tx-text">/</span>X · Tecnología
         </p>
         <h2 class="max-w-md text-3xl font-bold tracking-tight text-balance md:text-4xl lg:text-5xl">
-          Reserva inteligente,<br />
-          <span class="text-tx-muted">servicio oficial.</span>
+          El cerebro digital<br />
+          <span class="text-tx-muted">del taxi oficial.</span>
         </h2>
       </div>
       <p class="reveal d1 max-w-sm text-pretty text-tx-muted leading-relaxed">
-        Seis módulos que hacen de tu reserva en MadridTaxis.es una experiencia
-        digital completa, operada por taxi oficial de Madrid.
+        Nueve módulos integrados que forman el sistema operativo detrás de
+        MadridTaxis.es. Todo en producción, 0% humo.
       </p>
     </div>
 
-    <!-- Grid -->
+    <!-- Grid 3x3 -->
     <div class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
       {modules.map((m, i) => (
         <div class={`reveal d${Math.min(i + 1, 5)} group relative overflow-hidden rounded-2xl border border-white/6 bg-tx-card/40 backdrop-blur-sm transition-all duration-300 hover:border-tx-red/20 hover:bg-tx-card/70`}>
@@ -131,7 +155,7 @@ const modules = [
     <!-- Tech metrics band -->
     <div class="mt-12 grid grid-cols-2 gap-4 sm:grid-cols-4">
       {[
-        { label: "Voz activa", metric: "24/7" },
+        { label: "Voz IA activa", metric: "24/7" },
         { label: "Latencia GPS", metric: "<1s" },
         { label: "Precisión pin", metric: "±3m" },
         { label: "Uptime sistema", metric: "99.9%" },
